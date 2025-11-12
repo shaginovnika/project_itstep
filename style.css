@@ -1,0 +1,813 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+body{
+    background-color: #262626;
+}
+html{
+    scroll-behavior: smooth;
+}
+.BckImg img{
+    width: 100%;
+    height: 939px;
+    filter: brightness(50%);
+    object-fit: cover;
+    background-attachment: fixed;
+    
+}
+.NavBar nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 89px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.LeftSide {
+    width: 104px;
+    height: 64px;
+}
+.LeftSide a{
+    font-size: 18px;
+    color: white;
+}
+.RightSide{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.RightSide .Links{
+    display: flex;
+    gap: 30px;
+}
+.Links a{
+    font-size: 14px;
+    color: white;
+    transition-property: color;
+    transition-duration: 0.4s;
+    cursor: pointer;
+}
+.Links a:hover{
+    color: #6B655F;
+}
+.Btn button{
+    width: 122px;
+    height: 40px;
+    font-size: 14px;
+    color: white;
+    background-color: transparent;
+    border: 1px solid white;
+    transition-property: border,color;
+    transition-duration: 0.4s;
+}
+.Btn button:hover{
+    border: 1px solid;
+    color: #6B655F;
+}
+.Texts{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+}
+.Texts h1{
+    font-size: 60px;
+    color: white;
+}
+.Texts p{
+    font-size: 30px;
+    color: white;
+}
+
+
+.TxtBox1{
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+}
+.ImgBox1{
+    border: 1px solid #7D7163;
+    width: 637px;
+    height: 700px;
+}
+.ImgBox1 img{
+    width: 100%;
+
+}
+.TextBox1{
+    border: 1px solid #7D7163;
+    width: 637px;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.TextBox1 h1{
+    font-size: 40px;
+    color: white;
+}
+.List li{
+    font-size: 16px;
+    color: white;
+}
+.List ul{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.TxtBoxBtn{
+    cursor: pointer;
+}
+.TxtBoxBtn button{
+    width: 240px;
+    height: 60px;
+    font-size: 14px;
+    color: black;
+    background-color: #998A78;
+    border: none;
+    transition-property: background-color;
+    transition-duration: 0.3s;
+    cursor: pointer;
+}
+.TxtBoxBtn button:hover{
+    background-color: #B2A799;
+}
+.TextBoxes1{
+    display: flex;
+    justify-content: center;
+}
+.Svg svg{
+    width: 60px;
+    height: 60px;
+}
+.Box1{
+    border: 1px solid #7D7163;
+    border-top: none;
+    border-right: none;
+    width: 318.5px;
+    height: 287px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.Box2{
+    border: 1px solid #7D7163;
+    border-top: none;
+    border-right: none;
+    width: 318.5px;
+    height: 287px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.Box3{
+    border: 1px solid #7D7163;
+    border-top: none;
+    border-right: none;
+    width: 318.5px;
+    height: 287px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.Box4{
+    border: 1px solid #7D7163;
+    border-top: none;
+    width: 318.5px;
+    height: 287px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.Txt{
+    width: 76px;
+    height: 46px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.Box4 .Txt{
+    width: 79px;
+    height: 46px;
+}
+.Txt p{
+    font-size: 18px;
+    color: white;
+}
+
+
+.TextBoxes2{
+    display: flex;
+    justify-content: center;
+}
+.Img1{
+    border: 1px solid #7D7163;
+    border-top: none;
+    width: 639px;
+    height: 651px;
+}
+.Img1 img{
+    width: 100%;
+    height: 100%;
+}
+.Txt1{
+    border: 1px solid #7D7163;
+    border-top: none;
+    width: 635.8px;
+    height: 651px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    
+}
+.Txt1 .h1{
+    font-size: 40px;
+    color: white;
+    font-weight: bold;
+}
+.Txt1 .p1{
+    font-size: 30px;
+    color: #988977;
+    width: 272px;
+    margin-left: -177px;
+}
+.Txt1 p{
+    font-size: 16px;
+    color: white;
+    width: 447px;
+}
+
+
+
+.Title{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+    margin-top: 60px;
+}
+.Title h1{
+    color: white;
+    font-size: 40px;
+}
+.ImgBoxes{
+    display: flex;
+}
+.ImgLeft{
+    display: flex;
+    max-width: 600px;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+}
+.Im1{
+    border: 1px solid #7D7163;
+    width: 220px;
+    height: 271px;
+}
+.Im2{
+    border: 1px solid #7D7163;
+    width: 211px;
+    height: 183px;
+}
+.Im3{
+    border: 1px solid #7D7163;
+    width: 220px;
+    height: 132px;
+}
+.Im4{
+    border: 1px solid #7D7163;
+    width: 211px;
+    height: 235px;
+    margin-top: -100px;
+}
+.Im5{
+    border: 1px solid #7D7163;
+    width: 729px;
+    height: 478px;
+}
+.ImgBtn{
+    cursor: pointer;
+}
+.ImgBtn button{
+    width: 240px;
+    height: 60px;
+    font-size: 14px;
+    color: black;
+    background-color: #998A78;
+    border: none;
+    transition-property: background-color;
+    transition-duration: 0.3s;
+    cursor: pointer;
+}
+.ImgBtn button:hover{
+    background-color: #B2A799;
+}
+.ImgBtn{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+
+
+
+.TxtBorder{
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+.Border1{
+    border: 1px solid #7D7163;
+    width: 317px;
+    height: 437px;
+    background-color: #998A78;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.Border1 h1{
+    color: white;
+    font-size: 40px;
+    margin-left: -90px;
+}
+.Border2{
+    border: 1px solid #7D7163;
+    width: 317px;
+    height: 437px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.Border3{
+    border: 1px solid #7D7163;
+    width: 317px;
+    height: 437px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.Border4{
+    border: 1px solid #7D7163;
+    width: 317px;
+    height: 437px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.p7{
+    font-size: 16px;
+    color: white;
+    width: 215px;
+}
+.p5{
+    font-size: 30px;
+    color: #998A78;
+    width: 185px;
+}
+
+
+
+
+.LastOne{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+.ContactInfo{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.Title1 h1{
+    font-size: 40px;
+    color: #998A78;
+}
+.Svgs{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.Svg1 svg{
+    width: 30px;
+    height: 30px;
+}
+.Svg1{
+    display: flex;
+    gap: 20px;
+}
+.Svg1 p{
+    width: 165px;
+    font-size: 16px;
+    color: #998A78;
+}
+.Svg2 svg{
+    width: 30px;
+    height: 30px;
+}
+.Svg2{
+    display: flex;
+    gap: 20px;
+}
+.Svg2 p{
+    width: 165px;
+    font-size: 16px;
+    color: #998A78;
+}
+.Svg3 svg{
+    width: 30px;
+    height: 30px;
+}
+.Svg3{
+    display: flex;
+    gap: 20px;
+}
+.Svg3 p{
+    width: 165px;
+    font-size: 16px;
+    color: #998A78;
+}
+.LastText p{
+    font-size: 14px;
+    color: #998A78;
+    width: 176px;
+}
+.LastText a{
+    font-size: 14px;
+    color: #998A78;
+    text-decoration: underline;
+}
+
+
+.Saxeli{
+    display: flex;
+    flex-direction: column;
+}
+.Saxeli input{
+    width: 144px;
+    height: 44px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #998A78;
+    outline: none;
+}
+.Saxeli label{
+    font-size: 16px;
+    color: #998A78;
+}
+.Gvari{
+    display: flex;
+    flex-direction: column;
+}
+.Gvari input{
+    width: 144px;
+    height: 44px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #998A78;
+    outline: none;
+}
+.Gvari label{
+    font-size: 16px;
+    color: #998A78;
+}
+.Email{
+    display: flex;
+    flex-direction: column;
+}
+.Email input{
+    width: 337px;
+    height: 44px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #998A78;
+    outline: none;
+}
+.Email label{
+    font-size: 16px;
+    color: #998A78;
+}
+.Tel{
+    display: flex;
+    flex-direction: column;
+}
+.Tel input{
+    width: 144px;
+    height: 44px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #998A78;
+    outline: none;
+}
+.Tel label{
+    font-size: 16px;
+    color: #998A78;
+}
+.Adrs{
+    display: flex;
+    flex-direction: column;
+}
+.Adrs input{
+    width: 144px;
+    height: 44px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #998A78;
+    outline: none;
+}
+.Adrs label{
+    font-size: 16px;
+    color: #998A78;
+}
+.Saxeli{
+    display: flex;
+    flex-direction: column;
+}
+.SaxGvar{
+    display: flex;
+    gap: 49px;
+}
+.Addres{
+    display: flex;
+    gap: 49px;
+}
+.EmailBtn{
+    cursor: pointer;
+}
+.EmailBtn button{
+    width: 337px;
+    height: 45px;
+    background-color: transparent;
+    border: 1px solid #998A78;
+    font-size: 14px;
+    color: #998A78;
+    transition-property: background-color,color;
+    transition-duration: 0.3s;
+    margin-top: 40px;
+    cursor: pointer;
+}
+.EmailBtn button:hover{
+    background-color: #998A78;
+    color: #262626;
+
+}
+.LastLinks a{
+    cursor: pointer;
+}
+.LastLinks{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+.Lst{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.Lst a{
+    font-size: 14px;
+    color: #998A78;
+}
+.LstBtn button{
+    width: 129px;
+    height: 40px;
+    font-size: 14px;
+    color: black;
+    background-color: #998A78;
+    border: none;
+    transition-property: background-color;
+    transition-duration: 0.3s;
+    cursor: pointer;
+}
+.LstBtn button:hover{
+    background-color: #6B655F;
+}
+.icns{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    
+}
+.icns img{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+.imgicn{
+    position: fixed;
+    bottom: 5%;
+    left: 1.5%;
+}
+@media screen and (max-width:500px){
+    .Back{
+        background-image: url(https://static.wixstatic.com/media/ea26fd_e142fd7bcd8c46219312b22e8a91bb3c~mv2_d_4000_2447_s_4_2.jpeg/v1/fill/w_640,h_800,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/ea26fd_e142fd7bcd8c46219312b22e8a91bb3c~mv2_d_4000_2447_s_4_2.jpeg);
+        width: 100%;
+        height: auto;
+    }
+    .NavBar{
+        background-color: #262626;
+    }
+    .NavBar .Links{
+        display: none;
+    }
+    .NavBar .Btn{
+        display: none;
+    }
+    .Texts h1{
+        font-size: 28px;
+        width: 270px;
+    }
+    .Texts p{
+        font-size: 16px;
+    }
+    .Texts{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+
+    .TextBox1{
+        width: 320px;
+        height: 290px;
+        display: flex;
+        gap: 10px;
+    }
+    .TextBox1 h1{
+        font-size: 26px;
+    }
+    .List li{
+        font-size: 14px;
+    } 
+    .TxtBoxBtn button{
+        width: 160px;
+        height: 62px;
+        font-size: 13px;
+    }
+    .TxtBox2{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .ImgBox1{
+        width: 320px;
+        height: 240px;
+    }
+    .TextBoxes1{
+        display: flex;
+        max-width: 360px;
+        width: 100%;
+        flex-wrap: wrap;
+        margin-top: 110px;
+           
+    }
+    .Box1{
+        width: 160px;
+        height: 179px;
+        border-top: none;
+        border-left: none;
+        border-right: none;
+        border-bottom: 1px solid #7D7163;
+    }
+    .Box2{
+        width: 160px;
+        height: 179px;
+        border-top: none;
+        border-left: none;
+        border-right: none;
+        border-bottom: 1px solid #7D7163;
+    }
+    .Box3{
+        width: 160px;
+        height: 179px;
+        border-top: none;
+        border-left: none;
+        border-right: none;
+        border-bottom: 1px solid #7D7163;
+    }
+    .Box4{
+        width: 160px;
+        height: 179px;
+        border-top: none;
+        border-left: none;
+        border-right: none;
+        border-bottom: 1px solid #7D7163;
+    }
+
+
+    .TextBoxes2{
+        display: flex;
+        flex-direction: column;
+    }
+    .Txt1{
+        width: 320px;
+        height: 290px;
+        display: flex;
+        gap: 10px;
+        margin-left: 0;
+        padding-left: 40px;
+    }
+    .Txt1 h1{
+        font-size: 26px;
+    }
+    .p1{
+        font-size: 18px;
+    }
+    .Txt1 p{
+        font-size: 12px ;
+        width: 260px;
+        padding-left:60px ;
+    }
+
+    .Img1 img{
+        width: 100%;
+        height: 100%;
+    }
+    .Img1{
+        width: 320px;
+        height: 330px;
+    }
+    .ImgBoxes{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+
+    }
+    .ImgLeft{
+        display: flex;
+        gap: 5px;
+    }
+    .Im1{
+        width: 280px;
+        height: 346px;
+    }
+    .Im2{
+        width: 280px;
+        height: 187px;
+    }
+    .Im3{
+        width: 280px;
+        height: 243px;
+    }
+    .Im4{
+        width: 280px;
+        height: 311px;
+    }
+    .Im5{
+        width: 280px;
+        height: 186px;
+    }
+    .ImgRight{
+        display: flex;
+        justify-content: center;
+    }
+
+
+    .TxtBorder{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+
+
+    .LastOne{
+        display: flex;
+        flex-direction: column;
+    }
+    .MainContainer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+

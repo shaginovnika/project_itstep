@@ -1,0 +1,462 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:  border-box;
+    text-decoration: none;
+}
+body{
+    background-color: #262626;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+.NavBar nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 89px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.LeftSide {
+    width: 104px;
+    height: 64px;
+}
+.LeftSide a{
+    font-size: 18px;
+    color: white;
+}
+.RightSide{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.RightSide .Links{
+    display: flex;
+    gap: 30px;
+}
+.Links a{
+    font-size: 14px;
+    color: white;
+    transition-property: color;
+    transition-duration: 0.4s;
+    cursor: pointer;
+}
+.Links a:hover{
+    color: #6B655F;
+}
+.Btn button{
+    width: 122px;
+    height: 40px;
+    font-size: 14px;
+    color: white;
+    background-color: transparent;
+    border: 1px solid white;
+    transition-property: border,color;
+    transition-duration: 0.4s;
+}
+.Btn button:hover{
+    border: 1px solid;
+    color: #6B655F;
+}
+.box1{
+    width: 433px;
+    height: 401px;
+    background-color: #9A8A78;
+    border: 1px solid #9A8A78;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box1 p{
+    color: white;
+    font-size: 40px;
+    width: 153px;
+}
+.box2{
+    width: 433px;
+    height: 401px;
+    border: 1px solid #9A8A78;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box2 a{
+    font-size: 30px;
+    width: 176px;
+    color:#9A8A78 ;
+
+}
+.textboxses{
+    display: flex;
+    justify-content: center;
+}
+
+
+.icns{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.icns img{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+.imgicn{
+    position: fixed;
+    bottom: 5%;
+    left: 1.5%;
+}
+.second{
+    margin-top: 140px; 
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    padding-left: 110px;
+}
+.second h1{
+    font-size: 38px;
+    color: #9A8A78;
+}
+.second p{
+    color:white;
+    font-size: 20px;
+}
+.img1 img{
+    width: 391px;
+    height: 587px;
+    padding-left: 45px;
+}
+/* .img1:hover.h5{
+
+} */
+.img2 img{
+    width: 391px;
+    height: 261px;
+    border: 1px solid #9A8A78;
+}
+.img3 img{
+    width: 390px;
+    height: 464px;
+    border: 1px solid #9A8A78;
+}
+.img2{
+    display: flex;
+    flex-direction: column;
+    gap: 63px;
+    padding-left: 30px ;
+    
+}
+.img{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 65px;
+}
+.xazi{
+    width: 1745px;
+    height: 2px;
+    background-color: #9A8A78;
+    margin-top: 30px;
+    margin-left: 100px;
+}
+.second1{
+    margin-top: 30px; 
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    padding-left: 110px;
+}
+.second1 h1{
+    font-size: 38px;
+    color: #9A8A78;
+}
+.second1 p{
+    color:white;
+    font-size: 20px;
+}
+.img4 img{
+    width: 391px;
+    height: 261px;
+    margin-bottom: 50px;
+    border: 1px solid #9A8A78;
+}
+.img5 img{
+    width: 390px;
+    height: 260px;
+    border: 1px solid #9A8A78;
+}
+.img6{
+    display: flex;
+    flex-direction: column;
+    gap: 63px;
+    padding-left: 100px ;
+}
+.img6 img{
+    width: 391px;
+    height: 261px;
+    border: 1px solid #9A8A78;
+}
+.xazi2{
+    width: 1745px;
+    height: 2px;
+    background-color: #9A8A78;
+    margin-top: 30px;
+    margin-left: 100px;
+}
+.second2{
+    margin-top: 30px; 
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    padding-left: 110px;
+}
+.second2 h1{
+    font-size: 38px;
+    color: #9A8A78;
+}
+.second2 p{
+    color:white;
+    font-size: 20px;
+}
+.img8 img{
+    width: 390px;
+    height: 593px;
+    border: 1px solid #9A8A78;
+}
+.img9 img{
+    width: 391px;
+    height: 470px;
+    padding-left: 45px;
+}
+.img10{
+    display: flex;
+    flex-direction: column;
+    gap: 63px;
+}
+.img10 img{
+    width: 391px;
+    height: 261px;
+    border: 1px solid #9A8A78;
+}
+.img11 img{
+    width: 391px;
+    height: 261px;
+    margin-bottom: 50px;
+    border: 1px solid #9A8A78;
+}
+.LastOne{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+.ContactInfo{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.Title1 h1{
+    font-size: 40px;
+    color: #998A78;
+}
+.Svgs{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.Svg1 svg{
+    width: 30px;
+    height: 30px;
+}
+.Svg1{
+    display: flex;
+    gap: 20px;
+}
+.Svg1 p{
+    width: 165px;
+    font-size: 16px;
+    color: #998A78;
+}
+.Svg2 svg{
+    width: 30px;
+    height: 30px;
+}
+.Svg2{
+    display: flex;
+    gap: 20px;
+}
+.Svg2 p{
+    width: 165px;
+    font-size: 16px;
+    color: #998A78;
+}
+.Svg3 svg{
+    width: 30px;
+    height: 30px;
+}
+.Svg3{
+    display: flex;
+    gap: 20px;
+}
+.Svg3 p{
+    width: 165px;
+    font-size: 16px;
+    color: #998A78;
+}
+.LastText p{
+    font-size: 14px;
+    color: #998A78;
+    width: 176px;
+}
+.LastText a{
+    font-size: 14px;
+    color: #998A78;
+    text-decoration: underline;
+}
+
+
+.Saxeli{
+    display: flex;
+    flex-direction: column;
+}
+.Saxeli input{
+    width: 144px;
+    height: 44px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #998A78;
+    outline: none;
+}
+.Saxeli label{
+    font-size: 16px;
+    color: #998A78;
+}
+.Gvari{
+    display: flex;
+    flex-direction: column;
+}
+.Gvari input{
+    width: 144px;
+    height: 44px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #998A78;
+    outline: none;
+}
+.Gvari label{
+    font-size: 16px;
+    color: #998A78;
+}
+.Email{
+    display: flex;
+    flex-direction: column;
+}
+.Email input{
+    width: 337px;
+    height: 44px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #998A78;
+    outline: none;
+}
+.Email label{
+    font-size: 16px;
+    color: #998A78;
+}
+.Tel{
+    display: flex;
+    flex-direction: column;
+}
+.Tel input{
+    width: 144px;
+    height: 44px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #998A78;
+    outline: none;
+}
+.Tel label{
+    font-size: 16px;
+    color: #998A78;
+}
+.Adrs{
+    display: flex;
+    flex-direction: column;
+}
+.Adrs input{
+    width: 144px;
+    height: 44px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #998A78;
+    outline: none;
+}
+.Adrs label{
+    font-size: 16px;
+    color: #998A78;
+}
+.Saxeli{
+    display: flex;
+    flex-direction: column;
+}
+.SaxGvar{
+    display: flex;
+    gap: 49px;
+}
+.Addres{
+    display: flex;
+    gap: 49px;
+}
+.EmailBtn button{
+    width: 337px;
+    height: 45px;
+    background-color: transparent;
+    border: 1px solid #998A78;
+    font-size: 14px;
+    color: #998A78;
+    transition-property: background-color,color;
+    transition-duration: 0.3s;
+    margin-top: 40px;
+}
+.EmailBtn button:hover{
+    background-color: #998A78;
+    color: #262626;
+
+}
+.LastLinks{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.Lst{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.Lst a{
+    font-size: 14px;
+    color: #998A78;
+}
+.LstBtn button{
+    width: 129px;
+    height: 40px;
+    font-size: 14px;
+    color: black;
+    background-color: #998A78;
+    border: none;
+    transition-property: background-color;
+    transition-duration: 0.3s;
+}
+.LstBtn button:hover{
+    background-color: #6B655F;
+}
+
+
+
+
